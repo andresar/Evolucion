@@ -1,0 +1,43 @@
+# openspec/config.yaml
+schema: spec-driven
+
+context: |
+  Tech stack: Unity 6000.4.10f1, C#, URP 17.4.0, Input System 1.19.0
+  Architecture: Namespaced (Evolucion.Core, Evolucion.Managers), ScriptableObject-driven config, _-prefixed asset folders
+  Testing: Unity Test Framework 1.6.0 (Edit Mode + Play Mode), Strict TDD enabled
+  Style: _-prefix folders (_Scripts, _Art, _Prefabs, etc.), ScriptableObject for data, MonoBehaviour for entry points, DontDestroyOnLoad singleton pattern
+
+rules:
+  proposal:
+    - Include rollback plan for risky changes
+  specs:
+    - Use Given/When/Then for scenarios
+    - Use RFC 2119 keywords (MUST, SHALL, SHOULD, MAY)
+  design:
+    - Include sequence diagrams for complex flows
+    - Document architecture decisions with rationale
+  tasks:
+    - Group by phase, use hierarchical numbering
+    - Keep tasks completable in one session
+  apply:
+    - Follow existing code patterns
+    tdd: true
+    test_command: ""
+  verify:
+    test_command: ""
+    build_command: ""
+    coverage_threshold: 0
+  archive:
+    - Warn before merging destructive deltas
+
+testing:
+  strict_tdd: true
+  framework: unity-test-framework
+  version: 1.6.0
+  layers:
+    unit: editmode
+    integration: playmode
+    e2e: none
+  coverage_available: false
+  lint_available: false
+  formatter_available: false

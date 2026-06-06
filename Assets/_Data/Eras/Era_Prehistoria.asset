@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa9020cd9b608968f8c9ffcd5b2334be, type: 3}
+  m_Name: Era_Prehistoria
+  m_EditorClassIdentifier: Assembly-CSharp::Evolucion.Core.EraDefinition
+  eraName: Prehistoria
+  description: La era de los primeros humanos. Cazaban, recolectaban y descubrieron
+    el fuego.
+  icon: {fileID: 0}
+  uiColor: {r: 1, g: 1, b: 1, a: 1}
+  eraIndex: 0
+  nextEra: {fileID: 11400000, guid: 8e8c6e9e14ead4dbe915b16bae863e4f, type: 2}
+  startingPopulation: 5
+  startingFood: 10
+  startingGold: 0
+  historicalFact: "Hace unos 2.5 millones de a\xF1os, nuestros ancestros comenzaron
+    a usar herramientas de piedra. El dominio del fuego permiti\xF3 cocinar alimentos,
+    lo que ayud\xF3 al desarrollo del cerebro."
+  historicalImage: {fileID: 0}
