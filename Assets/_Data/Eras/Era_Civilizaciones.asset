@@ -12,14 +12,26 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fa9020cd9b608968f8c9ffcd5b2334be, type: 3}
   m_Name: Era_Civilizaciones
   m_EditorClassIdentifier: Assembly-CSharp::Evolucion.Core.EraDefinition
-  eraName: 
-  description: 
-  icon: {fileID: 0}
-  uiColor: {r: 1, g: 1, b: 1, a: 1}
-  eraIndex: 0
-  nextEra: {fileID: 11400000, guid: 00ea5236da4230d728715e7ee814a2fe, type: 2}
-  startingPopulation: 0
-  startingFood: 0
-  startingGold: 0
-  historicalFact: 
+  eraName: Civilizaciones
+  description: "La gente empez\xF3 a explorar el mundo en grandes barcos. Se inventaron
+    la imprenta y los telescopios."
+  icon: {fileID: 21300000, guid: 00e84eb2756a2d52d928ccb15a2e2e2e, type: 3}
+  uiColor: {r: 0.2, g: 0.4, b: 0.7, a: 1}
+  eraIndex: 3
+  nextEra: {fileID: 11400000, guid: 6316072a3d5c7c611bcb2e36f69254cc, type: 2}
+  startingPopulation: 40
+  startingFood: 30
+  startingGold: 15
+  startingWood: 20
+  startingStone: 20
+  advanceFood: 300
+  advanceWood: 200
+  advanceStone: 150
+  advanceGold: 100
+  startingHealth: 100
+  maxHunger: 140
+  foodConsumptionRate: 3
+  historicalFact: "\xBFSab\xEDas que los primeros libros se escrib\xEDan a mano y
+    eran muy caros? La imprenta permiti\xF3 hacer muchos libros baratos para que
+    todos pudieran aprender a leer."
   historicalImage: {fileID: 0}

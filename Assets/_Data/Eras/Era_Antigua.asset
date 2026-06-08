@@ -12,14 +12,26 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fa9020cd9b608968f8c9ffcd5b2334be, type: 3}
   m_Name: Era_Antigua
   m_EditorClassIdentifier: Assembly-CSharp::Evolucion.Core.EraDefinition
-  eraName: 
-  description: 
-  icon: {fileID: 0}
-  uiColor: {r: 1, g: 1, b: 1, a: 1}
-  eraIndex: 0
-  nextEra: {fileID: 11400000, guid: b31e77a925cad71e494cc3165078712a, type: 2}
-  startingPopulation: 0
-  startingFood: 0
-  startingGold: 0
-  historicalFact: 
+  eraName: Antigua
+  description: "Las primeras ciudades grandes. Los egipcios construyeron pir\xE1mides,
+    los griegos inventaron la democracia."
+  icon: {fileID: 21300000, guid: af33372ada974e1da92da4ab6f1974b0, type: 3}
+  uiColor: {r: 0.9, g: 0.75, b: 0.4, a: 1}
+  eraIndex: 1
+  nextEra: {fileID: 11400000, guid: 00ea5236da4230d728715e7ee814a2fe, type: 2}
+  startingPopulation: 10
+  startingFood: 15
+  startingGold: 5
+  startingWood: 10
+  startingStone: 10
+  advanceFood: 80
+  advanceWood: 60
+  advanceStone: 40
+  advanceGold: 20
+  startingHealth: 100
+  maxHunger: 100
+  foodConsumptionRate: 1
+  historicalFact: "\xBFSab\xEDas que los egipcios construyeron las pir\xE1mides sin
+    m\xE1quinas ni gr\xFAas? Usaban rampas de tierra y miles de personas empujando
+    piedras enormes."
   historicalImage: {fileID: 0}

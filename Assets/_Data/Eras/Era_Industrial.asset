@@ -12,14 +12,26 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fa9020cd9b608968f8c9ffcd5b2334be, type: 3}
   m_Name: Era_Industrial
   m_EditorClassIdentifier: Assembly-CSharp::Evolucion.Core.EraDefinition
-  eraName: 
-  description: 
-  icon: {fileID: 0}
-  uiColor: {r: 1, g: 1, b: 1, a: 1}
-  eraIndex: 0
+  eraName: Industrial
+  description: "Aparecieron las m\xE1quinas y las f\xE1bricas. La electricidad ilumin\xF3
+    las ciudades y los trenes conectaron el mundo."
+  icon: {fileID: 21300000, guid: 1ad590568cca8b7bdbcf7a48eab6efa6, type: 3}
+  uiColor: {r: 0.7, g: 0.3, b: 0.1, a: 1}
+  eraIndex: 4
   nextEra: {fileID: 0}
-  startingPopulation: 0
-  startingFood: 0
-  startingGold: 0
-  historicalFact: 
+  startingPopulation: 80
+  startingFood: 50
+  startingGold: 25
+  startingWood: 30
+  startingStone: 30
+  advanceFood: 350
+  advanceWood: 200
+  advanceStone: 150
+  advanceGold: 100
+  startingHealth: 100
+  maxHunger: 160
+  foodConsumptionRate: 4
+  historicalFact: "\xBFSab\xEDas que antes de la electricidad la gente usaba velas
+    y l\xE1mparas de aceite para ver de noche? La bombilla de Edison cambi\xF3 todo
+    eso para siempre."
   historicalImage: {fileID: 0}

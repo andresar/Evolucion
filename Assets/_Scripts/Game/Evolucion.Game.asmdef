@@ -1,0 +1,14 @@
+{
+  "name": "Evolucion.Game",
+  "rootNamespace": "Evolucion.Game",
+  "references": ["Evolucion.Core", "Evolucion.Managers", "Evolucion.Systems"],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

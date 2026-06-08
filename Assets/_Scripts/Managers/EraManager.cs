@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using Evolucion.Core;
 using UnityEngine;
@@ -14,6 +15,9 @@ namespace Evolucion.Managers
         [SerializeField] private int _currentEraIndex = 0;
 
         public EraDefinition CurrentEra => _eras.Count > 0 ? _eras[_currentEraIndex] : null;
+        public int CurrentEraIndex => _currentEraIndex;
+        public IReadOnlyList<EraDefinition> Eras => _eras;
+        public event Action<EraDefinition> OnEraLoaded;
 
         private void Start()
         {
@@ -23,7 +27,24 @@ namespace Evolucion.Managers
                 return;
             }
 
-            LoadEra(_currentEraIndex);
+            // Si alguien ya cargó una era (ej: desde save), no sobreescribir
+            if (!_eraLoaded)
+            {
+                LoadEra(_currentEraIndex);
+            }
+        }
+
+        private bool _eraLoaded;
+
+        /// <summary>
+        /// Load era by index (used by save system).
+        /// </summary>
+        public void LoadEra(int index)
+        {
+            if (index < 0 || index >= _eras.Count) return;
+            _currentEraIndex = index;
+            _eraLoaded = true;
+            DoLoadEra(_eras[index]);
         }
 
         public void AdvanceEra()
@@ -38,13 +59,26 @@ namespace Evolucion.Managers
             LoadEra(_currentEraIndex);
         }
 
-        private void LoadEra(int index)
+        /// <summary>
+        /// Load an era by its reference (used by ActionsPanel on advancement).
+        /// Finds the matching era in the list and loads it.
+        /// </summary>
+        public void LoadEra(EraDefinition era)
         {
-            var era = _eras[index];
-            Debug.Log($"[Evolucion] Era {index + 1}: {era.eraName} — {era.description}");
-            Debug.Log($"[Evolucion] Dato histórico: {era.historicalFact}");
+            var idx = _eras.IndexOf(era);
+            if (idx >= 0)
+                _currentEraIndex = idx;
+            DoLoadEra(era);
+        }
 
-            // TODO: Notificar a sistemas, actualizar UI, mostrar popup educativo
+        private void DoLoadEra(EraDefinition era)
+        {
+            Debug.Log($"[Evolucion] Era: {era.eraName} — {era.description}");
+            if (!string.IsNullOrEmpty(era.historicalFact))
+                Debug.Log($"[Evolucion] Dato histórico: {era.historicalFact}");
+
+            OnEraLoaded?.Invoke(era);
+            EraEvents.NotifyEraLoaded(era);
         }
     }
 }

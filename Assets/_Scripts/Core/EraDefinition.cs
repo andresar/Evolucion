@@ -22,6 +22,19 @@ namespace Evolucion.Core
         public int startingPopulation;
         public int startingFood;
         public int startingGold;
+        public int startingWood;
+        public int startingStone;
+
+        [Header("Avance de era")]
+        public int advanceFood;
+        public int advanceWood;
+        public int advanceStone;
+        public int advanceGold;
+
+        [Header("Supervivencia")]
+        public int startingHealth = 100;
+        public int maxHunger = 100;
+        public int foodConsumptionRate = 1;
 
         [Header("Educativo")]
         [TextArea(5, 10)] public string historicalFact;

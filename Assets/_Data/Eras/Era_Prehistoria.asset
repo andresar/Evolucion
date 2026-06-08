@@ -13,16 +13,24 @@ MonoBehaviour:
   m_Name: Era_Prehistoria
   m_EditorClassIdentifier: Assembly-CSharp::Evolucion.Core.EraDefinition
   eraName: Prehistoria
-  description: La era de los primeros humanos. Cazaban, recolectaban y descubrieron
-    el fuego.
-  icon: {fileID: 0}
+  description: Los primeros humanos. Aprendieron a usar el fuego y a hacer herramientas
+    de piedra.
+  icon: {fileID: 21300000, guid: bcaec4624fa07a34788136e2fddd1e58, type: 3}
   uiColor: {r: 1, g: 1, b: 1, a: 1}
   eraIndex: 0
   nextEra: {fileID: 11400000, guid: 8e8c6e9e14ead4dbe915b16bae863e4f, type: 2}
   startingPopulation: 5
   startingFood: 10
-  startingGold: 0
-  historicalFact: "Hace unos 2.5 millones de a\xF1os, nuestros ancestros comenzaron
-    a usar herramientas de piedra. El dominio del fuego permiti\xF3 cocinar alimentos,
-    lo que ayud\xF3 al desarrollo del cerebro."
+  startingGold: 10
+  startingWood: 10
+  startingStone: 10
+  advanceFood: 30
+  advanceWood: 20
+  advanceStone: 15
+  advanceGold: 10
+  startingHealth: 100
+  maxHunger: 100
+  foodConsumptionRate: 1
+  historicalFact: "\xBFSab\xEDas que antes los humanos viv\xEDan en cuevas y pintaban
+    animales en las paredes? Esas pinturas todav\xEDa se pueden ver hoy."
   historicalImage: {fileID: 0}

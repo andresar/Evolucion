@@ -1,0 +1,22 @@
+{
+  "name": "Evolucion.Tests.EditMode",
+  "rootNamespace": "Evolucion.Tests.EditMode",
+  "references": [
+    "Evolucion.Core",
+    "Evolucion.Managers",
+    "Evolucion.Systems",
+    "Evolucion.UI",
+    "Evolucion.Game"
+  ],
+  "includePlatforms": ["Editor"],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": ["UNITY_INCLUDE_TESTS"],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
